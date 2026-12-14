@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.6.1">
+<ModelTarget name="Laptops" targetId="0c66d29c7659402d832d882d469bac6d" version="14.0" toolVersion="11.6.1" bbox="-0.204854 -2.98023e-08 -0.172287 0.145789 0.245 0.117714" upVector="0 1 0" previewImage="0c66d29c7659402d832d882d469bac6d_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Laptopss_assembly" assemblyId="24af911bcf4d4f5cbb0a8f526caa9bc4">
+<Part name="Laptops" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="-0.0297821 0.125153 0.798722" rotation="AD: 1 0.000660402 -0.00460185 196.333" image="Laptops_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

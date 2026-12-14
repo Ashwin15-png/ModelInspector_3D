@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="Laptops" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="Laptopss_assembly" assemblyId="24af911bcf4d4f5cbb0a8f526caa9bc4">
+<Part name="Laptops" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="-0.0297821 0.125153 0.798722" rotation="AD: 1 0.000660402 -0.00460185 196.333" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>
